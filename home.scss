@@ -206,8 +206,7 @@ body {
       transition: 0.3s;
 
       &:hover {
-        background-color: $white;
-        color: $primary-color;
+        text-decoration: underline;
       }
     }
   }

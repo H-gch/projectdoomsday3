@@ -1,0 +1,227 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap');
+
+@font-face {
+  font-family: RobotoCondensed-ExtraBold;
+  src: url();
+}
+
+@font-face {
+  font-family: RobotoCondensed-Light;
+  src: url();
+}
+
+
+
+
+$dark-bg: #001825;
+$white: #ffffff;
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #001825;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.prices {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 60px 24px 40px;
+}
+
+.heading {
+  margin-bottom: 32px;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  border: 1px solid #0038ff;
+  margin-bottom: 72px;
+}
+
+.table:last-of-type {
+  margin-bottom: 0;
+}
+
+th {
+  height: 90px;
+  padding: 0 32px;
+  background: #0038ff;
+  color: $white;
+  font-size: 16px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 36px 32px;
+  border-bottom: 1px solid #0038ff;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+.name {
+  width: 30%;
+}
+
+.time {
+  width: 20%;
+}
+
+.price {
+  width: 15%;
+}
+
+.note {
+  width: 35%;
+}
+
+td.name,td.price {
+  font-weight: 700;
+}
+
+.works {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 60px 24px 80px;
+  text-align: center;
+}
+
+.works-title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.works-text {
+  margin-top: 12px;
+  color: #ffffff;
+}
+
+.cards {
+  display: flex;
+  gap: 32px;
+  margin-top: 48px;
+  text-align: left;
+}
+
+.card {
+  flex: 1;
+  padding: 48px 40px;
+  background: #001825;
+  border: 1px solid #0038ff;
+}
+
+.number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 36px;
+  background: #0038ff;
+  color: $white;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.card h3 {
+  font-size: 28px;
+}
+
+.card p {
+  margin-top: 18px;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .prices {
+    padding: 40px 16px 24px;
+  }
+
+  .heading {
+    font-size: 28px;
+  }
+
+  thead {
+    display: none;
+  }
+
+  table,tbody,tr, td {
+    display: block;
+  }
+
+  tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 20px 16px;
+    border-bottom: 1px solid #0038ff;
+  }
+
+  tr:last-child {
+    border-bottom: none;
+  }
+
+  td {
+    padding: 0;
+    border-bottom: none;
+    font-size: 18px;
+  }
+
+  td.name, td.note {
+    width: 100%;
+  }
+
+  td.time,
+  td.price {
+    width: auto;
+  }
+
+  td.price {
+    margin-left: auto;
+  }
+
+  .works {
+    padding: 40px 16px 56px;
+  }
+
+  .works-title {
+    font-size: 26px;
+  }
+
+  .cards {
+    flex-direction: column;
+    margin-top: 32px;
+  }
+
+  .card {
+    padding: 32px 24px;
+  }
+
+  .card h3 {
+    font-size: 24px;
+  }
+
+  .card p {
+    font-size: 18px;
+  }
+}

@@ -37,10 +37,12 @@ $white: #ffffff;
   padding: 42px 20px 40px;
   border-bottom: 1px solid $white;
 
-  h1 {
+  a {
     font-size: 80px;
     font-weight: 700;
     line-height: 1.2;
+    text-decoration: none;
+    color: $white;
   }
 }
 

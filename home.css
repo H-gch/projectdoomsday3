@@ -196,8 +196,7 @@ body {
   transition: 0.3s;
 }
 .section-two .section-twobtn a:hover {
-  background-color: #ffffff;
-  color: #0038FF;
+  text-decoration: underline;
 }
 
 .section-two-content {
